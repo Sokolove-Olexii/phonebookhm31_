@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/phonebookhm31_/static/css/main.72220bfc.css",
+    "main.js": "/phonebookhm31_/static/js/main.73a46d10.js",
+    "index.html": "/phonebookhm31_/index.html",
+    "main.72220bfc.css.map": "/phonebookhm31_/static/css/main.72220bfc.css.map",
+    "main.73a46d10.js.map": "/phonebookhm31_/static/js/main.73a46d10.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.72220bfc.css",
+    "static/js/main.73a46d10.js"
+  ]
+}
